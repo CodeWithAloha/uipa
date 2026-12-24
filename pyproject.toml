@@ -31,7 +31,7 @@ dependencies = [
     "django-storages == 1.14.*",
     "django-taggit>=2",
     "django-treebeard >= 5",
-    "djangorestframework == 3.16.*",
+    "djangorestframework >= 3.16",
     "djangorestframework-csv == 3.0.*",
     "djangorestframework-jsonp == 1.0.*",
     "drf-spectacular[sidecar] == 0.28.*",
