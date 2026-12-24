@@ -11,7 +11,7 @@ dependencies = [
     "django~=5.2",
     "bleach == 6.4.*",
     "celery >= 5.2.2",
-    "channels == 4.2.*",
+    "channels ~= 4.2",
     "coreapi == 2.3.*",
     "dj-database-url == 2.1.*",
     "django-celery-beat >= 2.8.1",
