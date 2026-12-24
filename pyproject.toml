@@ -22,7 +22,7 @@ dependencies = [
     "django-floppyforms",
     "django-fsm == 2.8.*",
     "django-json-widget >= 1.1,< 2.3",
-    "django-leaflet == 0.32.*",
+    "django-leaflet >= 0.29,< 0.35",
     "django-mfa3 >= 1.0.0",
     "django-oauth-toolkit >= 3.0.1",
     "django-parler == 2.3.*",
