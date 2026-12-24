@@ -31,7 +31,7 @@
     "postcss": "^8.4.49",
     "prettier": "^2.4.0",
     "prettier-config-standard": "^5.0.0",
-    "sass": "^1.58.3",
+    "sass": "^2.2.0",
     "typescript": "^5.1.6",
     "vite": "^8.4.6",
     "vite-plugin-dev-manifest": "^1.0.9",
