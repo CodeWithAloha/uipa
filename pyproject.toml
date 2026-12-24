@@ -6,34 +6,34 @@ authors = ["Suchandra Thapa <suchandra@gmail.com>"]
 readme = "README.md"
 requires-python = "== 3.13.*"
 dependencies = [
-    "django~=4.2.30",
+    "django~=5.2.17",
     "bleach == 6.4.*",
     "celery >= 5.2.2",
-    "channels == 4.0.*",
+    "channels == 4.2.*",
     "coreapi == 2.3.*",
     "dj-database-url == 2.1.*",
-    "django-celery-beat == 2.6.*",
+    "django-celery-beat >= 2.8.1",
     "django-celery-email == 3.0.*",
     "django-configurations == 2.5.*",
     "django-contrib-comments == 2.2.*",
     "django-crossdomainmedia >= 0.0.4",
     "django-elasticsearch-dsl >=8.0,<9.0",
-    "django-filter == 23.5.*",
-    "django-floppyforms == 1.9.*",
+    "django-filter >= 25.1",
+    "django-floppyforms",
     "django-fsm == 2.8.*",
     "django-json-widget == 1.1.*",
-    "django-leaflet == 0.29.*",
-    "django-mfa3 == 0.11.*",
-    "django-oauth-toolkit == 2.4.0",
+    "django-leaflet == 0.32.*",
+    "django-mfa3 >= 1.0.0",
+    "django-oauth-toolkit >= 3.0.1",
     "django-parler == 2.3.*",
     "django-storages == 1.14.*",
     "django-taggit>=2",
-    "django-treebeard == 4.7.*",
-    "djangorestframework == 3.14.*",
+    "django-treebeard >= 5",
+    "djangorestframework == 3.16.*",
     "djangorestframework-csv == 3.0.*",
     "djangorestframework-jsonp == 1.0.*",
-    "drf-spectacular[sidecar] == 0.27.*",
-    "easy-thumbnails == 2.9.*",
+    "drf-spectacular[sidecar] == 0.28.*",
+    "easy-thumbnails == 2.10.*",
     "elasticsearch-dsl >=8.0.0,<9.0.0",
     "elasticsearch >=8.0.0,<9.0.0",
     "froide",
@@ -49,20 +49,21 @@ dependencies = [
     "python-magic == 0.4.*",
     "python-mimeparse == 1.6.*",
     "python-slugify == 8.0.*",
-    "reportlab == 4.1.*",
+    "reportlab == 4.4.*",
     "requests == 2.33.*",
     "wand == 0.6.*",
     "weasyprint == 70.0.*",
     "websockets == 12.0.*",
-    "pikepdf == 9.0.0",
-    "django-filingcabinet @ git+https://github.com/okfde/django-filingcabinet.git@main",
+    "pikepdf == 9.7.*",
+    "django-filingcabinet @ git+https://github.com/okfde/django-filingcabinet.git@2492bb294dbe1a01ae9cc8baec4a25aa7f4980ec",
     "pygtail"
 ]
 
 [tool.uv.sources]
 #django-filingcabinet = { git = "https://github.com/okfde/django-filingcabinet", branch="main"}
 pygtail = { git = "https://github.com/okfde/pygtail", rev = "dac8bc6fc8d65c7ac820806e570242919616e946" }
-froide = { git = "https://github.com/codewithaloha/froide2"}
+froide = { git = "https://github.com/codewithaloha/froide3", rev="3febba88731cacf06d0da9fa0e8d57202cf0b53b"}
+django-floppyforms = { git = "https://github.com/CodeWithAloha/django-floppyforms", rev="0fccf877f6800b3f80fe1b7707cc29c2cb5b4110"}
 
 [dependency-groups]
 dev = ["beautifulsoup4 == 4.12.*",
@@ -78,7 +79,7 @@ dev = ["beautifulsoup4 == 4.12.*",
     "monkeytype == 23.*",
     "mypy == 1.*",
     "pbr == 6.*",
-    "pre-commit == 3.*",
+    "pre-commit >= 3,< 5",
     "pycodestyle == 2.*",
     "pyflakes == 3.2.*",
     "pytest-django == 4.8.*",
