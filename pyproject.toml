@@ -62,7 +62,7 @@ dependencies = [
 [tool.uv.sources]
 #django-filingcabinet = { git = "https://github.com/okfde/django-filingcabinet", branch="main"}
 pygtail = { git = "https://github.com/okfde/pygtail", rev = "dac8bc6fc8d65c7ac820806e570242919616e946" }
-froide = { git = "https://github.com/codewithaloha/froide3", rev="3febba88731cacf06d0da9fa0e8d57202cf0b53b"}
+froide = { git = "https://github.com/codewithaloha/froide3", rev="0301c80a4d0561557724e38575fdb62c9cb4a7f9"}
 django-floppyforms = { git = "https://github.com/CodeWithAloha/django-floppyforms", rev="0fccf877f6800b3f80fe1b7707cc29c2cb5b4110"}
 
 [dependency-groups]
